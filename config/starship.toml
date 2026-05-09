@@ -1,0 +1,38 @@
+format = """
+$directory\
+$git_branch\
+$git_status\
+$python\
+$nodejs\
+$cmd_duration\
+$line_break\
+$character"""
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+
+[git_branch]
+format = "[$symbol$branch(:$remote_branch)]($style) "
+
+[git_status]
+ahead = "[${count}](green)"
+behind = "[${count}](red)"
+diverged = "[${ahead_count}](green)[${behind_count}](red)"
+modified = "[!${count}](yellow)"
+untracked = "[?${count}](blue)"
+staged = "[+${count}](green)"
+
+[python]
+format = "[$symbol$version( \\($virtualenv\\))]($style) "
+
+[nodejs]
+format = "[$symbol$version]($style) "
+
+[cmd_duration]
+min_time = 2_000
+format = "took [$duration]($style) "
+
+[character]
+success_symbol = "[>](bold green)"
+error_symbol = "[>](bold red)"

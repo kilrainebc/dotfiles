@@ -1,0 +1,6 @@
+# Work-only brew packages
+# Add work tools here as needed
+
+# cask "docker"
+# cask "slack"
+# cask "zoom"

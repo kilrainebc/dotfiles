@@ -1,0 +1,11 @@
+# Personal-only brew packages
+
+# --- GUI apps ---
+cask "iterm2"
+cask "raycast"
+
+# Uncomment what you use:
+# cask "discord"
+# cask "spotify"
+# cask "visual-studio-code"
+# cask "1password"
