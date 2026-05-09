@@ -43,6 +43,12 @@ alias la="eza -a"
 alias tree="eza --tree"
 alias lg="lazygit"
 
+# tmux: `tm` attaches to "main" (or creates it). `tm <name>` for a named session.
+tm() {
+  local name="${1:-main}"
+  tmux attach -t "$name" 2>/dev/null || tmux new -s "$name"
+}
+
 # --- Tool init ---
 eval "$(zoxide init zsh)"
 eval "$(starship init zsh)"

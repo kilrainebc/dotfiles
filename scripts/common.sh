@@ -46,6 +46,7 @@ link_file "$DOTFILES_DIR/zsh/.zshrc"                    "$HOME/.zshrc"
 link_file "$DOTFILES_DIR/git/.gitconfig"                "$HOME/.gitconfig"
 link_file "$DOTFILES_DIR/git/.gitignore_global"         "$HOME/.gitignore_global"
 link_file "$DOTFILES_DIR/vim/.vimrc"                    "$HOME/.vimrc"
+link_file "$DOTFILES_DIR/tmux/.tmux.conf"               "$HOME/.tmux.conf"
 
 mkdir -p "$HOME/.config/fastfetch"
 link_file "$DOTFILES_DIR/config/fastfetch/config.jsonc" "$HOME/.config/fastfetch/config.jsonc"

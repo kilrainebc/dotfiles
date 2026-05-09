@@ -17,6 +17,7 @@ brew "lazygit"            # terminal UI for git
 brew "ripgrep"            # fast grep (rg)
 brew "starship"           # cross-platform prompt
 brew "tldr"               # simplified man pages
+brew "tmux"               # terminal multiplexer
 brew "zoxide"             # smarter cd (z command)
 
 # --- System info ---
